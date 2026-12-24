@@ -1,0 +1,448 @@
+{
+  "nber_rss": {
+    "enabled": true,
+    "name": "NBER Working Papers",
+    "category": "NBER Working Papers",
+    "url": "https://back.nber.org/rss/new.xml"
+  },
+  "journals": [
+    {
+      "name": "American Economic Review",
+      "abbr": "AER",
+      "category": "Econ Top 5",
+      "subfield": "General",
+      "issns": ["0002-8282", "1944-7981"]
+    },
+    {
+      "name": "Econometrica",
+      "abbr": "ECMA",
+      "category": "Econ Top 5",
+      "subfield": "General",
+      "issns": ["0012-9682", "1468-0262"]
+    },
+    {
+      "name": "Journal of Political Economy",
+      "abbr": "JPE",
+      "category": "Econ Top 5",
+      "subfield": "General",
+      "issns": ["0022-3808", "1537-534X"]
+    },
+    {
+      "name": "The Quarterly Journal of Economics",
+      "abbr": "QJE",
+      "category": "Econ Top 5",
+      "subfield": "General",
+      "issns": ["0033-5533", "1531-4650"]
+    },
+    {
+      "name": "Review of Economic Studies",
+      "abbr": "REStud",
+      "category": "Econ Top 5",
+      "subfield": "General",
+      "issns": ["0034-6527", "1467-937X"]
+    },
+
+    {
+      "name": "Review of Economics and Statistics",
+      "abbr": "REStat",
+      "category": "Econ General & Review",
+      "subfield": "General",
+      "issns": ["0034-6535", "1530-9142"]
+    },
+    {
+      "name": "Journal of the European Economic Association",
+      "abbr": "JEEA",
+      "category": "Econ General & Review",
+      "subfield": "General",
+      "issns": ["1542-4766", "1542-4774"]
+    },
+    {
+      "name": "American Economic Review: Insights",
+      "abbr": "AER: Insights",
+      "category": "Econ General & Review",
+      "subfield": "General",
+      "issns": ["2640-205X", "2640-2068"]
+    },
+    {
+      "name": "Journal of Economic Literature",
+      "abbr": "JEL",
+      "category": "Econ General & Review",
+      "subfield": "Review",
+      "issns": ["0022-0515", "2328-8175"]
+    },
+    {
+      "name": "Journal of Economic Perspectives",
+      "abbr": "JEP",
+      "category": "Econ General & Review",
+      "subfield": "Review",
+      "issns": ["0895-3309", "1944-7965"]
+    },
+    {
+      "name": "The Economic Journal",
+      "abbr": "EJ",
+      "category": "Econ General & Review",
+      "subfield": "General",
+      "issns": ["0013-0133", "1468-0297"]
+    },
+    {
+      "name": "International Economic Review",
+      "abbr": "IER",
+      "category": "Econ General & Review",
+      "subfield": "General",
+      "issns": ["0020-6598", "1468-2354"]
+    },
+    {
+      "name": "European Economic Review",
+      "abbr": "EER",
+      "category": "Econ General & Review",
+      "subfield": "General",
+      "issns": ["0014-2921", "1873-572X"]
+    },
+
+    {
+      "name": "American Economic Journal: Applied Economics",
+      "abbr": "AEJ: Applied",
+      "category": "Econ Field Top",
+      "subfield": "Applied Micro",
+      "issns": ["1945-7782", "1945-7790"]
+    },
+    {
+      "name": "American Economic Journal: Macroeconomics",
+      "abbr": "AEJ: Macro",
+      "category": "Econ Field Top",
+      "subfield": "Macroeconomics",
+      "issns": ["1945-7707", "1945-7715"]
+    },
+    {
+      "name": "American Economic Journal: Microeconomics",
+      "abbr": "AEJ: Micro",
+      "category": "Econ Field Top",
+      "subfield": "Microeconomics",
+      "issns": ["1945-7669", "1945-7685"]
+    },
+    {
+      "name": "American Economic Journal: Economic Policy",
+      "abbr": "AEJ: Policy",
+      "category": "Econ Field Top",
+      "subfield": "Public / Policy",
+      "issns": ["1945-7731", "1945-774X"]
+    },
+    {
+      "name": "Journal of Political Economy Microeconomics",
+      "abbr": "JPE Micro",
+      "category": "Econ Field Top",
+      "subfield": "Microeconomics",
+      "issns": ["2832-9368", "2832-9376"]
+    },
+    {
+      "name": "Journal of Political Economy Macroeconomics",
+      "abbr": "JPE Macro",
+      "category": "Econ Field Top",
+      "subfield": "Macroeconomics",
+      "issns": ["2832-9341", "2832-935X"]
+    },
+    {
+      "name": "Journal of Econometrics",
+      "abbr": "JoE",
+      "category": "Econ Field Top",
+      "subfield": "Econometrics",
+      "issns": ["0304-4076", "1872-6895"]
+    },
+    {
+      "name": "Quantitative Economics",
+      "abbr": "QE",
+      "category": "Econ Field Top",
+      "subfield": "Econometrics / Quant",
+      "issns": ["1759-7323", "1759-7331"]
+    },
+    {
+      "name": "Journal of Business & Economic Statistics",
+      "abbr": "JBES",
+      "category": "Econ Field Top",
+      "subfield": "Econometrics",
+      "issns": ["0735-0015", "1537-2707"]
+    },
+    {
+      "name": "Journal of Monetary Economics",
+      "abbr": "JME",
+      "category": "Econ Field Top",
+      "subfield": "Macroeconomics",
+      "issns": ["0304-3932", "1873-1295"]
+    },
+    {
+      "name": "Review of Economic Dynamics",
+      "abbr": "RED",
+      "category": "Econ Field Top",
+      "subfield": "Macroeconomics",
+      "issns": ["1094-2025", "1096-6099"]
+    },
+    {
+      "name": "Journal of Economic Theory",
+      "abbr": "JET",
+      "category": "Econ Field Top",
+      "subfield": "Micro Theory",
+      "issns": ["0022-0531", "1095-7235"]
+    },
+    {
+      "name": "Theoretical Economics",
+      "abbr": "TE",
+      "category": "Econ Field Top",
+      "subfield": "Micro Theory",
+      "issns": ["1933-6837", "1555-7561"]
+    },
+    {
+      "name": "Games and Economic Behavior",
+      "abbr": "GEB",
+      "category": "Econ Field Top",
+      "subfield": "Game Theory",
+      "issns": ["0899-8256", "1090-2473"]
+    },
+    {
+      "name": "The RAND Journal of Economics",
+      "abbr": "RAND",
+      "category": "Econ Field Top",
+      "subfield": "Industrial Organization",
+      "issns": ["0741-6261", "1756-2171"]
+    },
+    {
+      "name": "Journal of Public Economics",
+      "abbr": "JPubE",
+      "category": "Econ Field Top",
+      "subfield": "Public Economics",
+      "issns": ["0047-2727", "1879-2316"]
+    },
+    {
+      "name": "Journal of Labor Economics",
+      "abbr": "JOLE",
+      "category": "Econ Field Top",
+      "subfield": "Labor Economics",
+      "issns": ["0734-306X", "1537-5307"]
+    },
+    {
+      "name": "Journal of Human Resources",
+      "abbr": "JHR",
+      "category": "Econ Field Top",
+      "subfield": "Labor / Applied Micro",
+      "issns": ["0022-166X", "1548-8004"]
+    },
+    {
+      "name": "Journal of Development Economics",
+      "abbr": "JDE",
+      "category": "Econ Field Top",
+      "subfield": "Development",
+      "issns": ["0304-3878", "1872-6089"]
+    },
+    {
+      "name": "Journal of International Economics",
+      "abbr": "JIE",
+      "category": "Econ Field Top",
+      "subfield": "International / Trade",
+      "issns": ["0022-1996", "1873-0353"]
+    },
+    {
+      "name": "Journal of Urban Economics",
+      "abbr": "JUE",
+      "category": "Econ Field Top",
+      "subfield": "Urban Economics",
+      "issns": ["0094-1190", "1095-9068"]
+    },
+    {
+      "name": "Journal of Health Economics",
+      "abbr": "JHE",
+      "category": "Econ Field Top",
+      "subfield": "Health Economics",
+      "issns": ["0167-6296", "1879-1646"]
+    },
+    {
+      "name": "Journal of Environmental Economics and Management",
+      "abbr": "JEEM",
+      "category": "Econ Field Top",
+      "subfield": "Environmental",
+      "issns": ["0095-0696", "1096-0449"]
+    },
+    {
+      "name": "The Journal of Law and Economics",
+      "abbr": "JLE",
+      "category": "Econ Field Top",
+      "subfield": "Law & Economics",
+      "issns": ["0022-2186", "1537-5285"]
+    },
+    {
+      "name": "Journal of Economic Growth",
+      "abbr": "JEG",
+      "category": "Econ Field Top",
+      "subfield": "Growth",
+      "issns": ["1381-4338", "1573-7020"]
+    },
+    {
+      "name": "The Journal of Economic History",
+      "abbr": "JEH",
+      "category": "Econ Field Top",
+      "subfield": "Economic History",
+      "issns": ["0022-0507", "1471-6372"]
+    },
+    {
+      "name": "Experimental Economics",
+      "abbr": "ExpEcon",
+      "category": "Econ Field Top",
+      "subfield": "Experimental",
+      "issns": ["1386-4157", "1573-6938"]
+    },
+
+    {
+      "name": "The Journal of Finance",
+      "abbr": "JF",
+      "category": "Finance Top 3",
+      "subfield": "Finance",
+      "issns": ["0022-1082", "1540-6261"]
+    },
+    {
+      "name": "Journal of Financial Economics",
+      "abbr": "JFE",
+      "category": "Finance Top 3",
+      "subfield": "Finance",
+      "issns": ["0304-405X", "1879-2774"]
+    },
+    {
+      "name": "The Review of Financial Studies",
+      "abbr": "RFS",
+      "category": "Finance Top 3",
+      "subfield": "Finance",
+      "issns": ["0893-9454", "1465-7368"]
+    },
+
+    {
+      "name": "Management Science",
+      "abbr": "MS",
+      "category": "Management Top",
+      "subfield": "General Management",
+      "issns": ["0025-1909", "1526-5501"]
+    },
+    {
+      "name": "Organization Science",
+      "abbr": "OS",
+      "category": "Management Top",
+      "subfield": "Organization / Strategy",
+      "issns": ["1047-7039", "1526-5455"]
+    },
+    {
+      "name": "Academy of Management Journal",
+      "abbr": "AMJ",
+      "category": "Management Top",
+      "subfield": "Management / OB",
+      "issns": ["0001-4273", "1948-0989"]
+    },
+    {
+      "name": "Academy of Management Review",
+      "abbr": "AMR",
+      "category": "Management Top",
+      "subfield": "Management Theory",
+      "issns": ["0363-7425", "1930-3807"]
+    },
+    {
+      "name": "Strategic Management Journal",
+      "abbr": "SMJ",
+      "category": "Management Top",
+      "subfield": "Strategy",
+      "issns": ["0143-2095", "1097-0266"]
+    },
+    {
+      "name": "Administrative Science Quarterly",
+      "abbr": "ASQ",
+      "category": "Management Top",
+      "subfield": "Organization Theory",
+      "issns": ["0001-8392", "1930-3815"]
+    },
+    {
+      "name": "Operations Research",
+      "abbr": "OR",
+      "category": "Management Top",
+      "subfield": "Operations",
+      "issns": ["0030-364X", "1526-5463"]
+    },
+    {
+      "name": "Information Systems Research",
+      "abbr": "ISR",
+      "category": "Management Top",
+      "subfield": "Information Systems",
+      "issns": ["1047-7047", "1526-5536"]
+    },
+    {
+      "name": "MIS Quarterly",
+      "abbr": "MISQ",
+      "category": "Management Top",
+      "subfield": "Information Systems",
+      "issns": ["0276-7783", "2162-9730"]
+    },
+    {
+      "name": "Journal of Applied Psychology",
+      "abbr": "JAP",
+      "category": "Management Top",
+      "subfield": "OB / Psychology",
+      "issns": ["0021-9010", "1939-1854"]
+    },
+    {
+      "name": "Organizational Behavior and Human Decision Processes",
+      "abbr": "OBHDP",
+      "category": "Management Top",
+      "subfield": "OB / Decision",
+      "issns": ["0749-5978", "1095-9920"]
+    },
+    {
+      "name": "Journal of Management",
+      "abbr": "JOM",
+      "category": "Management Top",
+      "subfield": "General Management",
+      "issns": ["0149-2063", "1557-1211"]
+    },
+    {
+      "name": "Journal of International Business Studies",
+      "abbr": "JIBS",
+      "category": "Management Top",
+      "subfield": "International Business",
+      "issns": ["0047-2506", "1478-6990"]
+    },
+    {
+      "name": "Marketing Science",
+      "abbr": "MktSci",
+      "category": "Management Top",
+      "subfield": "Marketing",
+      "issns": ["0732-2399", "1526-548X"]
+    },
+    {
+      "name": "Journal of Marketing",
+      "abbr": "JM",
+      "category": "Management Top",
+      "subfield": "Marketing",
+      "issns": ["0022-2429", "1547-7185"]
+    },
+    {
+      "name": "Journal of Marketing Research",
+      "abbr": "JMR",
+      "category": "Management Top",
+      "subfield": "Marketing",
+      "issns": ["0022-2437", "1547-7193"]
+    },
+    {
+      "name": "Journal of Consumer Research",
+      "abbr": "JCR",
+      "category": "Management Top",
+      "subfield": "Consumer Research",
+      "issns": ["0093-5301", "1537-5277"]
+    },
+    {
+      "name": "Manufacturing & Service Operations Management",
+      "abbr": "MSOM",
+      "category": "Management Top",
+      "subfield": "Operations",
+      "issns": ["1523-4614", "1526-5498"]
+    },
+    {
+      "name": "Production and Operations Management",
+      "abbr": "POM",
+      "category": "Management Top",
+      "subfield": "Operations",
+      "issns": ["1059-1478", "1937-5956"]
+    }
+  ]
+}
